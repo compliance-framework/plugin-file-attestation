@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.5](https://github.com/compliance-framework/plugin-file-attestation/compare/v0.2.4...v0.2.5) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** update security fixes (gomod) [security] ([#33](https://github.com/compliance-framework/plugin-file-attestation/issues/33)) ([261410b](https://github.com/compliance-framework/plugin-file-attestation/commit/261410b5b7189e09f13c5cf07e877e9af2f36e14))
+
 ## [0.2.4](https://github.com/compliance-framework/plugin-file-attestation/compare/v0.2.3...v0.2.4) (2026-12-02)
 
 
